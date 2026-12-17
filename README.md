@@ -62,3 +62,8 @@ Tests include database tests that apply the real migration to an in-process Post
 Needs the owner's approval before: creating the Supabase project, adding real environment values, deploying anywhere, enabling anonymous reporting, enabling any automatic importer, public launch (legal wording, contact details, moderator rota).
 
 See `docs/ARCHITECTURE.md`, `docs/SOURCE_AUDIT.md`, `docs/CHANGELOG.md`.
+
+## Governance
+
+- [Project Governance](docs/governance/PROJECT_GOVERNANCE.md)
+- [Inherited KONAM and KAP Policies](docs/governance/INHERITED_POLICIES.md)
